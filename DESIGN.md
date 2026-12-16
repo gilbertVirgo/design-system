@@ -51,6 +51,7 @@ Disabled: 0.4 opacity.
 | Does something (Add, Remove, Sign out) | underlined word, in its own colour |
 | Offers a choice (menu, Yes/No, On/Off) | up and down chevrons after the value |
 | Opens a screen or pane | right chevron |
+| Goes back a screen | left chevron before the word Back, not underlined, top left |
 | Shows or hides rows (Done 3) | down chevron, up when open |
 | System controls (pickers, toggles, sheets, swipe and context menus, text fields) | as the system draws them |
 
